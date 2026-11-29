@@ -1,8 +1,46 @@
 {
-  "generated_at": "2026-11-27T21:25:14Z",
+  "generated_at": "2026-11-29T07:38:21Z",
   "league_name": "Wet Meat League 2.0",
   "season": "2026",
   "transactions": [
+    {
+      "adds": [
+        "6803"
+      ],
+      "avatar": "https://sleepercdn.com/uploads/c995aa2c2ba3e093d0c185e3e360478a.jpg",
+      "created": 1795919484955,
+      "drops": [
+        "13276"
+      ],
+      "id": "1432593789213474816",
+      "manager": "__hellbent",
+      "roster_id": 5,
+      "roster_ids": [
+        5
+      ],
+      "team_name": "Uncirc Du Penix",
+      "type": "free_agent",
+      "week": 12
+    },
+    {
+      "adds": [
+        "5844"
+      ],
+      "avatar": "https://sleepercdn.com/uploads/c995aa2c2ba3e093d0c185e3e360478a.jpg",
+      "created": 1795910680734,
+      "drops": [
+        "13293"
+      ],
+      "id": "1432556861634125824",
+      "manager": "__hellbent",
+      "roster_id": 5,
+      "roster_ids": [
+        5
+      ],
+      "team_name": "Uncirc Du Penix",
+      "type": "free_agent",
+      "week": 12
+    },
     {
       "adds": [
         "13394"
