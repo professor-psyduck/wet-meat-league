@@ -1,8 +1,42 @@
 {
-  "generated_at": "2026-11-29T07:38:21Z",
+  "generated_at": "2026-11-29T20:39:00Z",
   "league_name": "Wet Meat League 2.0",
   "season": "2026",
   "transactions": [
+    {
+      "adds": [
+        "10213"
+      ],
+      "avatar": "https://sleepercdn.com/uploads/715df7962cbd24255ef14560283b35a1.jpg",
+      "created": 1795975997652,
+      "drops": [],
+      "id": "1432830820640382976",
+      "manager": "RoombaCentral",
+      "roster_id": 3,
+      "roster_ids": [
+        3
+      ],
+      "team_name": "BillCroskeyCanDrownAFish",
+      "type": "free_agent",
+      "week": 12
+    },
+    {
+      "adds": [
+        "11625"
+      ],
+      "avatar": "https://sleepercdn.com/uploads/433fd949a052363048a734a9a109b658",
+      "created": 1795942283512,
+      "drops": [],
+      "id": "1432689413292326912",
+      "manager": "Prof_Ducky69fdf",
+      "roster_id": 2,
+      "roster_ids": [
+        2
+      ],
+      "team_name": "The Moist Balls",
+      "type": "free_agent",
+      "week": 12
+    },
     {
       "adds": [
         "6803"
