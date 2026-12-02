@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:26:20Z",
+  "generated_at": "2026-12-02T02:53:13Z",
   "rosters": [
     {
       "avatar": "https://sleepercdn.com/uploads/ccb39d0295bfb4fa56581137f2752251.png",
@@ -23,7 +23,7 @@
         "WAS"
       ],
       "record": {
-        "losses": 7,
+        "losses": 8,
         "ties": 0,
         "wins": 4
       },
@@ -61,7 +61,7 @@
       "record": {
         "losses": 7,
         "ties": 0,
-        "wins": 4
+        "wins": 5
       },
       "roster_id": 2,
       "starters": [
@@ -71,7 +71,7 @@
         "11620",
         "11635",
         "8210",
-        "11625",
+        "12490",
         "13281",
         "BUF"
       ],
@@ -83,7 +83,6 @@
       "players": [
         "10213",
         "10219",
-        "11610",
         "11783",
         "12506",
         "12514",
@@ -99,20 +98,20 @@
         "NYG"
       ],
       "record": {
-        "losses": 4,
+        "losses": 5,
         "ties": 0,
         "wins": 7
       },
       "roster_id": 3,
       "starters": [
         "6770",
-        "6813",
+        "8150",
         "6790",
         "7564",
         "8167",
         "12506",
-        "8150",
-        "10219",
+        "12514",
+        "12533",
         "NYG"
       ],
       "team_name": "BillCroskeyCanDrownAFish"
@@ -139,7 +138,7 @@
         "SF"
       ],
       "record": {
-        "losses": 8,
+        "losses": 9,
         "ties": 0,
         "wins": 3
       },
@@ -181,7 +180,7 @@
       "record": {
         "losses": 6,
         "ties": 0,
-        "wins": 5
+        "wins": 6
       },
       "roster_id": 5,
       "starters": [
@@ -220,7 +219,7 @@
       "record": {
         "losses": 1,
         "ties": 0,
-        "wins": 10
+        "wins": 11
       },
       "roster_id": 6,
       "starters": [
@@ -258,7 +257,7 @@
         "NYJ"
       ],
       "record": {
-        "losses": 7,
+        "losses": 8,
         "ties": 0,
         "wins": 4
       },
@@ -299,17 +298,17 @@
       "record": {
         "losses": 6,
         "ties": 0,
-        "wins": 5
+        "wins": 6
       },
       "roster_id": 8,
       "starters": [
         "11566",
-        "8155",
+        "9509",
         "4034",
         "8112",
-        "8146",
+        "6801",
         "4993",
-        "9509",
+        "13279",
         "7611",
         "PIT"
       ],
@@ -339,7 +338,7 @@
       "record": {
         "losses": 5,
         "ties": 0,
-        "wins": 6
+        "wins": 7
       },
       "roster_id": 9,
       "starters": [
@@ -348,7 +347,7 @@
         "12512",
         "7547",
         "12526",
-        "12517",
+        "3214",
         "4983",
         "13337",
         "CHI"
@@ -377,7 +376,7 @@
         "DEN"
       ],
       "record": {
-        "losses": 4,
+        "losses": 5,
         "ties": 0,
         "wins": 7
       },

@@ -1,8 +1,25 @@
 {
-  "generated_at": "2026-12-01T02:26:20Z",
+  "generated_at": "2026-12-02T02:53:13Z",
   "league_name": "Wet Meat League 2.0",
   "season": "2026",
   "transactions": [
+    {
+      "adds": [],
+      "avatar": "https://sleepercdn.com/uploads/715df7962cbd24255ef14560283b35a1.jpg",
+      "created": 1796129635372,
+      "drops": [
+        "11610"
+      ],
+      "id": "1433475223948099584",
+      "manager": "RoombaCentral",
+      "roster_id": 3,
+      "roster_ids": [
+        3
+      ],
+      "team_name": "BillCroskeyCanDrownAFish",
+      "type": "free_agent",
+      "week": 12
+    },
     {
       "adds": [
         "10213"

@@ -17,15 +17,15 @@
     "standings": "content/standings.json",
     "transactions": "content/transactions.json"
   },
-  "generated_at": "2026-12-01T02:26:20Z",
+  "generated_at": "2026-12-02T02:53:13Z",
   "league_name": "Wet Meat League 2.0",
   "mode": "in_season",
   "power": {
     "method": "computed",
-    "week": 11
+    "week": 12
   },
   "transactions": {
-    "count": 247,
+    "count": 248,
     "trades": 7
   }
 }
