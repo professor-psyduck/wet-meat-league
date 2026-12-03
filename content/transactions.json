@@ -1,8 +1,177 @@
 {
-  "generated_at": "2026-12-02T02:53:13Z",
+  "generated_at": "2026-12-03T07:41:02Z",
   "league_name": "Wet Meat League 2.0",
   "season": "2026",
   "transactions": [
+    {
+      "adds": [
+        "4039"
+      ],
+      "avatar": "https://sleepercdn.com/uploads/c4fb14e42058197512010827a4b8d458.jpg",
+      "created": 1796269728362,
+      "drops": [],
+      "id": "1434062816536449024",
+      "manager": "laidbacula",
+      "roster_id": 8,
+      "roster_ids": [
+        8
+      ],
+      "team_name": "Brave Mujahideen Fighters",
+      "type": "free_agent",
+      "week": 13
+    },
+    {
+      "adds": [
+        "4147"
+      ],
+      "avatar": "https://sleepercdn.com/uploads/ccb39d0295bfb4fa56581137f2752251.png",
+      "created": 1796263291948,
+      "drops": [
+        "7567"
+      ],
+      "id": "1434035820255256576",
+      "manager": "EntropyEngine",
+      "roster_id": 1,
+      "roster_ids": [
+        1
+      ],
+      "team_name": "Fully Torqued",
+      "type": "free_agent",
+      "week": 13
+    },
+    {
+      "adds": [
+        "CIN"
+      ],
+      "avatar": "https://sleepercdn.com/uploads/ccb39d0295bfb4fa56581137f2752251.png",
+      "created": 1796263263352,
+      "drops": [
+        "WAS"
+      ],
+      "id": "1434035700319158272",
+      "manager": "EntropyEngine",
+      "roster_id": 1,
+      "roster_ids": [
+        1
+      ],
+      "team_name": "Fully Torqued",
+      "type": "free_agent",
+      "week": 13
+    },
+    {
+      "adds": [
+        "7553"
+      ],
+      "avatar": "https://sleepercdn.com/uploads/ccb39d0295bfb4fa56581137f2752251.png",
+      "created": 1796263238974,
+      "drops": [
+        "8126"
+      ],
+      "id": "1434035598070403072",
+      "manager": "EntropyEngine",
+      "roster_id": 1,
+      "roster_ids": [
+        1
+      ],
+      "team_name": "Fully Torqued",
+      "type": "free_agent",
+      "week": 13
+    },
+    {
+      "adds": [
+        "4943"
+      ],
+      "avatar": "https://sleepercdn.com/uploads/ccb39d0295bfb4fa56581137f2752251.png",
+      "created": 1796263194848,
+      "drops": [
+        "12545"
+      ],
+      "id": "1434035412992532480",
+      "manager": "EntropyEngine",
+      "roster_id": 1,
+      "roster_ids": [
+        1
+      ],
+      "team_name": "Fully Torqued",
+      "type": "free_agent",
+      "week": 13
+    },
+    {
+      "adds": [
+        "TB"
+      ],
+      "avatar": "https://sleepercdn.com/uploads/715df7962cbd24255ef14560283b35a1.jpg",
+      "bid": 0,
+      "created": 1796212534007,
+      "drops": [
+        "NYG"
+      ],
+      "id": "1433822926024482816",
+      "manager": "RoombaCentral",
+      "roster_id": 3,
+      "roster_ids": [
+        3
+      ],
+      "team_name": "BillCroskeyCanDrownAFish",
+      "type": "waiver",
+      "week": 13
+    },
+    {
+      "adds": [
+        "13414"
+      ],
+      "avatar": "https://sleepercdn.com/uploads/433fd949a052363048a734a9a109b658",
+      "bid": 0,
+      "created": 1796185313562,
+      "drops": [],
+      "id": "1433708755203137536",
+      "manager": "Prof_Ducky69fdf",
+      "roster_id": 2,
+      "roster_ids": [
+        2
+      ],
+      "team_name": "The Moist Balls",
+      "type": "waiver",
+      "week": 12
+    },
+    {
+      "adds": [
+        "12522"
+      ],
+      "avatar": "https://sleepercdn.com/uploads/433fd949a052363048a734a9a109b658",
+      "bid": 0,
+      "created": 1796185290695,
+      "drops": [],
+      "id": "1433708659287814144",
+      "manager": "Prof_Ducky69fdf",
+      "roster_id": 2,
+      "roster_ids": [
+        2
+      ],
+      "team_name": "The Moist Balls",
+      "type": "waiver",
+      "week": 12
+    },
+    {
+      "adds": [
+        "13294"
+      ],
+      "avatar": "https://sleepercdn.com/uploads/d0fd66d5437aebf6c17812c12aa560cd",
+      "bid": 15,
+      "created": 1796146284702,
+      "drops": [
+        "12499"
+      ],
+      "id": "1433545056299520000",
+      "manager": "DaMan_K",
+      "roster_id": 9,
+      "roster_ids": [
+        9
+      ],
+      "team_name": "Jahmyroquai",
+      "type": "waiver",
+      "week": 12
+    },
     {
       "adds": [],
       "avatar": "https://sleepercdn.com/uploads/715df7962cbd24255ef14560283b35a1.jpg",
@@ -18,6 +187,46 @@
       ],
       "team_name": "BillCroskeyCanDrownAFish",
       "type": "free_agent",
+      "week": 12
+    },
+    {
+      "adds": [
+        "11557"
+      ],
+      "avatar": "https://sleepercdn.com/uploads/c995aa2c2ba3e093d0c185e3e360478a.jpg",
+      "bid": 0,
+      "created": 1796065903045,
+      "drops": [
+        "4017"
+      ],
+      "id": "1433207911189872640",
+      "manager": "__hellbent",
+      "roster_id": 5,
+      "roster_ids": [
+        5
+      ],
+      "team_name": "Uncirc Du Penix",
+      "type": "waiver",
+      "week": 12
+    },
+    {
+      "adds": [
+        "13322"
+      ],
+      "avatar": "https://sleepercdn.com/uploads/c4fb14e42058197512010827a4b8d458.jpg",
+      "bid": 9,
+      "created": 1796059312383,
+      "drops": [
+        "4993"
+      ],
+      "id": "1433180267949850624",
+      "manager": "laidbacula",
+      "roster_id": 8,
+      "roster_ids": [
+        8
+      ],
+      "team_name": "Brave Mujahideen Fighters",
+      "type": "waiver",
       "week": 12
     },
     {
