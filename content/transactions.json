@@ -1,8 +1,46 @@
 {
-  "generated_at": "2026-12-03T07:41:02Z",
+  "generated_at": "2026-12-04T07:59:53Z",
   "league_name": "Wet Meat League 2.0",
   "season": "2026",
   "transactions": [
+    {
+      "adds": [
+        "12492"
+      ],
+      "avatar": "https://sleepercdn.com/avatars/thumbs/b3338675f635c2c1f42b469621d38ec6",
+      "created": 1796340805928,
+      "drops": [
+        "3257"
+      ],
+      "id": "1434360937451618304",
+      "manager": "moontitties",
+      "roster_id": 7,
+      "roster_ids": [
+        7
+      ],
+      "team_name": "MoonKings",
+      "type": "free_agent",
+      "week": 13
+    },
+    {
+      "adds": [
+        "GB"
+      ],
+      "avatar": "https://sleepercdn.com/avatars/thumbs/b3338675f635c2c1f42b469621d38ec6",
+      "created": 1796340582488,
+      "drops": [
+        "DAL"
+      ],
+      "id": "1434360000276365312",
+      "manager": "moontitties",
+      "roster_id": 7,
+      "roster_ids": [
+        7
+      ],
+      "team_name": "MoonKings",
+      "type": "free_agent",
+      "week": 13
+    },
     {
       "adds": [
         "4039"
