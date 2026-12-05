@@ -1,8 +1,78 @@
 {
-  "generated_at": "2026-12-04T07:59:53Z",
+  "generated_at": "2026-12-05T07:57:53Z",
   "league_name": "Wet Meat League 2.0",
   "season": "2026",
   "transactions": [
+    {
+      "adds": [
+        "10236"
+      ],
+      "avatar": "https://sleepercdn.com/uploads/433fd949a052363048a734a9a109b658",
+      "created": 1796449281202,
+      "drops": [
+        "9228"
+      ],
+      "id": "1434815915731460096",
+      "manager": "Prof_Ducky69fdf",
+      "roster_id": 2,
+      "roster_ids": [
+        2
+      ],
+      "team_name": "The Moist Balls",
+      "type": "free_agent",
+      "week": 13
+    },
+    {
+      "adds": [
+        "6130"
+      ],
+      "avatar": "https://sleepercdn.com/uploads/433fd949a052363048a734a9a109b658",
+      "created": 1796449244458,
+      "drops": [],
+      "id": "1434815761615966208",
+      "manager": "Prof_Ducky69fdf",
+      "roster_id": 2,
+      "roster_ids": [
+        2
+      ],
+      "team_name": "The Moist Balls",
+      "type": "free_agent",
+      "week": 13
+    },
+    {
+      "adds": [
+        "6783"
+      ],
+      "avatar": "https://sleepercdn.com/uploads/c4fb14e42058197512010827a4b8d458.jpg",
+      "created": 1796430920052,
+      "drops": [],
+      "id": "1434738903486590976",
+      "manager": "laidbacula",
+      "roster_id": 8,
+      "roster_ids": [
+        8
+      ],
+      "team_name": "Brave Mujahideen Fighters",
+      "type": "free_agent",
+      "week": 13
+    },
+    {
+      "adds": [],
+      "avatar": "https://sleepercdn.com/uploads/c4fb14e42058197512010827a4b8d458.jpg",
+      "created": 1796430673798,
+      "drops": [
+        "13301"
+      ],
+      "id": "1434737870622425088",
+      "manager": "laidbacula",
+      "roster_id": 8,
+      "roster_ids": [
+        8
+      ],
+      "team_name": "Brave Mujahideen Fighters",
+      "type": "free_agent",
+      "week": 13
+    },
     {
       "adds": [
         "12492"
