@@ -1,0 +1,188 @@
+{
+  "generated_at": "2026-12-08T18:41:22Z",
+  "method": "computed",
+  "model": null,
+  "rankings": [
+    {
+      "avatar": "https://sleepercdn.com/uploads/13b778c553d1bea9d64c726691981b03.jpg",
+      "blurb": "As-salamu Lakers sit atop the Wet Meat League at 12-1. 1874.7 points for — everyone else is, by definition, wet meat.",
+      "fpts": 1874.7,
+      "fpts_against": 1397.6,
+      "manager": "bostwik",
+      "power": 100.0,
+      "rank": 1,
+      "record": {
+        "losses": 1,
+        "ties": 0,
+        "wins": 12
+      },
+      "roster_id": 6,
+      "standings_rank": 1,
+      "team_name": "As-salamu Lakers",
+      "trend": 0
+    },
+    {
+      "avatar": "https://sleepercdn.com/uploads/5f6681b0ee4a98c36f0d828362777f34.jpg",
+      "blurb": "America Jackson: 8-5, 1712.9 PF. A legitimate contender, and insufferable about it.",
+      "fpts": 1712.9,
+      "fpts_against": 1510.24,
+      "manager": "cfaz23",
+      "power": 60.8,
+      "rank": 2,
+      "record": {
+        "losses": 5,
+        "ties": 0,
+        "wins": 8
+      },
+      "roster_id": 10,
+      "standings_rank": 2,
+      "team_name": "America Jackson",
+      "trend": 0
+    },
+    {
+      "avatar": "https://sleepercdn.com/uploads/d0fd66d5437aebf6c17812c12aa560cd",
+      "blurb": "Jahmyroquai: 8-5, 1625.84 PF. A legitimate contender, and insufferable about it.",
+      "fpts": 1625.84,
+      "fpts_against": 1560.46,
+      "manager": "DaMan_K",
+      "power": 52.8,
+      "rank": 3,
+      "record": {
+        "losses": 5,
+        "ties": 0,
+        "wins": 8
+      },
+      "roster_id": 9,
+      "standings_rank": 3,
+      "team_name": "Jahmyroquai",
+      "trend": 0
+    },
+    {
+      "avatar": "https://sleepercdn.com/uploads/c4fb14e42058197512010827a4b8d458.jpg",
+      "blurb": "Brave Mujahideen Fighters (7-6, 1636.22 PF) — competent, unspectacular, the team that quietly ruins your week.",
+      "fpts": 1636.22,
+      "fpts_against": 1661.76,
+      "manager": "laidbacula",
+      "power": 44.6,
+      "rank": 4,
+      "record": {
+        "losses": 6,
+        "ties": 0,
+        "wins": 7
+      },
+      "roster_id": 8,
+      "standings_rank": 5,
+      "team_name": "Brave Mujahideen Fighters",
+      "trend": 1
+    },
+    {
+      "avatar": "https://sleepercdn.com/uploads/715df7962cbd24255ef14560283b35a1.jpg",
+      "blurb": "BillCroskeyCanDrownAFish (7-6, 1648.22 PF) — competent, unspectacular, the team that quietly ruins your week.",
+      "fpts": 1648.22,
+      "fpts_against": 1638.24,
+      "manager": "RoombaCentral",
+      "power": 38.0,
+      "rank": 5,
+      "record": {
+        "losses": 6,
+        "ties": 0,
+        "wins": 7
+      },
+      "roster_id": 3,
+      "standings_rank": 4,
+      "team_name": "BillCroskeyCanDrownAFish",
+      "trend": -1
+    },
+    {
+      "avatar": "https://sleepercdn.com/uploads/c995aa2c2ba3e093d0c185e3e360478a.jpg",
+      "blurb": "Uncirc Du Penix (6-7, 1570.36 PF) — competent, unspectacular, the team that quietly ruins your week.",
+      "fpts": 1570.36,
+      "fpts_against": 1666.78,
+      "manager": "__hellbent",
+      "power": 29.5,
+      "rank": 6,
+      "record": {
+        "losses": 7,
+        "ties": 0,
+        "wins": 6
+      },
+      "roster_id": 5,
+      "standings_rank": 6,
+      "team_name": "Uncirc Du Penix",
+      "trend": 0
+    },
+    {
+      "avatar": "https://sleepercdn.com/avatars/thumbs/b3338675f635c2c1f42b469621d38ec6",
+      "blurb": "MoonKings (5-8, 1512.98 PF) — competent, unspectacular, the team that quietly ruins your week.",
+      "fpts": 1512.98,
+      "fpts_against": 1511.64,
+      "manager": "moontitties",
+      "power": 27.1,
+      "rank": 7,
+      "record": {
+        "losses": 8,
+        "ties": 0,
+        "wins": 5
+      },
+      "roster_id": 7,
+      "standings_rank": 7,
+      "team_name": "MoonKings",
+      "trend": 0
+    },
+    {
+      "avatar": "https://sleepercdn.com/uploads/ccb39d0295bfb4fa56581137f2752251.png",
+      "blurb": "Fully Torqued (4-9, 1552.64 PF) — competent, unspectacular, the team that quietly ruins your week.",
+      "fpts": 1552.64,
+      "fpts_against": 1698.48,
+      "manager": "EntropyEngine",
+      "power": 11.7,
+      "rank": 8,
+      "record": {
+        "losses": 9,
+        "ties": 0,
+        "wins": 4
+      },
+      "roster_id": 1,
+      "standings_rank": 9,
+      "team_name": "Fully Torqued",
+      "trend": 1
+    },
+    {
+      "avatar": "https://sleepercdn.com/uploads/433fd949a052363048a734a9a109b658",
+      "blurb": "The Moist Balls (5-8, 1493.9 PF) — competent, unspectacular, the team that quietly ruins your week.",
+      "fpts": 1493.9,
+      "fpts_against": 1743.56,
+      "manager": "Prof_Ducky69fdf",
+      "power": 10.0,
+      "rank": 9,
+      "record": {
+        "losses": 8,
+        "ties": 0,
+        "wins": 5
+      },
+      "roster_id": 2,
+      "standings_rank": 8,
+      "team_name": "The Moist Balls",
+      "trend": -1
+    },
+    {
+      "avatar": "https://sleepercdn.com/uploads/9df387f141645d682167d2a1d5398943.jpg",
+      "blurb": "Dead last. Hot Dog Fridge at 3-10, 1500.8 PF. The desk reviewed the tape and now regrets it.",
+      "fpts": 1500.8,
+      "fpts_against": 1739.8,
+      "manager": "SmeIIingSalts",
+      "power": 5.3,
+      "rank": 10,
+      "record": {
+        "losses": 10,
+        "ties": 0,
+        "wins": 3
+      },
+      "roster_id": 4,
+      "standings_rank": 10,
+      "team_name": "Hot Dog Fridge",
+      "trend": 0
+    }
+  ],
+  "season": "2026"
+}

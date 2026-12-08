@@ -7,7 +7,7 @@
     "score": null,
     "team_name": "TBD"
   },
-  "generated_at": "2026-12-08T02:13:32Z",
+  "generated_at": "2026-12-08T18:41:22Z",
   "league_name": "Wet Meat League 2.0",
   "rounds": [
     {
@@ -17,11 +17,11 @@
           "m": 1,
           "placement": null,
           "t1": {
-            "avatar": "https://sleepercdn.com/uploads/d0fd66d5437aebf6c17812c12aa560cd",
-            "manager": "DaMan_K",
-            "roster_id": 9,
+            "avatar": "https://sleepercdn.com/uploads/715df7962cbd24255ef14560283b35a1.jpg",
+            "manager": "RoombaCentral",
+            "roster_id": 3,
             "score": 0,
-            "team_name": "Jahmyroquai"
+            "team_name": "BillCroskeyCanDrownAFish"
           },
           "t2": {
             "avatar": "https://sleepercdn.com/uploads/c4fb14e42058197512010827a4b8d458.jpg",
@@ -44,11 +44,11 @@
             "team_name": "Uncirc Du Penix"
           },
           "t2": {
-            "avatar": "https://sleepercdn.com/uploads/715df7962cbd24255ef14560283b35a1.jpg",
-            "manager": "RoombaCentral",
-            "roster_id": 3,
+            "avatar": "https://sleepercdn.com/uploads/d0fd66d5437aebf6c17812c12aa560cd",
+            "manager": "DaMan_K",
+            "roster_id": 9,
             "score": 0,
-            "team_name": "BillCroskeyCanDrownAFish"
+            "team_name": "Jahmyroquai"
           },
           "winner_roster_id": null
         }
