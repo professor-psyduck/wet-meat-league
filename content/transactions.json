@@ -1,8 +1,46 @@
 {
-  "generated_at": "2026-12-10T03:15:37Z",
+  "generated_at": "2026-12-10T22:59:19Z",
   "league_name": "Wet Meat League 2.0",
   "season": "2026",
   "transactions": [
+    {
+      "adds": [
+        "CLE"
+      ],
+      "avatar": "https://sleepercdn.com/uploads/ccb39d0295bfb4fa56581137f2752251.png",
+      "created": 1796927266965,
+      "drops": [
+        "CIN"
+      ],
+      "id": "1436820733329149952",
+      "manager": "EntropyEngine",
+      "roster_id": 1,
+      "roster_ids": [
+        1
+      ],
+      "team_name": "Fully Torqued",
+      "type": "free_agent",
+      "week": 14
+    },
+    {
+      "adds": [
+        "11557"
+      ],
+      "avatar": "https://sleepercdn.com/uploads/ccb39d0295bfb4fa56581137f2752251.png",
+      "created": 1796927224828,
+      "drops": [
+        "4943"
+      ],
+      "id": "1436820556593762304",
+      "manager": "EntropyEngine",
+      "roster_id": 1,
+      "roster_ids": [
+        1
+      ],
+      "team_name": "Fully Torqued",
+      "type": "free_agent",
+      "week": 14
+    },
     {
       "adds": [
         "13670"
@@ -56,6 +94,26 @@
       ],
       "team_name": "Uncirc Du Penix",
       "type": "free_agent",
+      "week": 14
+    },
+    {
+      "adds": [
+        "CHI"
+      ],
+      "avatar": "https://sleepercdn.com/avatars/thumbs/b3338675f635c2c1f42b469621d38ec6",
+      "bid": 98,
+      "created": 1796836864358,
+      "drops": [
+        "GB"
+      ],
+      "id": "1436441557313024000",
+      "manager": "moontitties",
+      "roster_id": 7,
+      "roster_ids": [
+        7
+      ],
+      "team_name": "MoonKings",
+      "type": "waiver",
       "week": 14
     },
     {
