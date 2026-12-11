@@ -17,7 +17,7 @@
     "nfl_week": 14,
     "season_type": "regular"
   },
-  "generated_at": "2026-12-10T22:59:19Z",
+  "generated_at": "2026-12-11T15:18:26Z",
   "network": {
     "abbr": "WMLN",
     "name": "Wet Meat League Network"
@@ -212,6 +212,11 @@
       "n": "Kirk Cousins",
       "pos": "QB",
       "t": "MIN"
+    },
+    "11729": {
+      "n": "Sione Vaki",
+      "pos": "RB",
+      "t": "DET"
     },
     "11783": {
       "n": "Ryan Flournoy",

@@ -1,8 +1,27 @@
 {
-  "generated_at": "2026-12-10T22:59:19Z",
+  "generated_at": "2026-12-11T15:18:26Z",
   "league_name": "Wet Meat League 2.0",
   "season": "2026",
   "transactions": [
+    {
+      "adds": [
+        "11729"
+      ],
+      "avatar": "https://sleepercdn.com/uploads/9df387f141645d682167d2a1d5398943.jpg",
+      "created": 1796958774825,
+      "drops": [
+        "5892"
+      ],
+      "id": "1436952886872391680",
+      "manager": "SmeIIingSalts",
+      "roster_id": 4,
+      "roster_ids": [
+        4
+      ],
+      "team_name": "Hot Dog Fridge",
+      "type": "free_agent",
+      "week": 14
+    },
     {
       "adds": [
         "CLE"
