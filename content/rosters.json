@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:51:36Z",
+  "generated_at": "2026-12-15T14:03:58Z",
   "rosters": [
     {
       "avatar": "https://sleepercdn.com/uploads/ccb39d0295bfb4fa56581137f2752251.png",
@@ -23,7 +23,7 @@
         "CLE"
       ],
       "record": {
-        "losses": 9,
+        "losses": 10,
         "ties": 0,
         "wins": 4
       },
@@ -62,7 +62,7 @@
         "BUF"
       ],
       "record": {
-        "losses": 8,
+        "losses": 9,
         "ties": 0,
         "wins": 5
       },
@@ -101,20 +101,20 @@
         "TB"
       ],
       "record": {
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
         "wins": 7
       },
       "roster_id": 3,
       "starters": [
         "8183",
-        "8150",
+        "6790",
         "6813",
         "7564",
         "8167",
         "12506",
         "12514",
-        "13296",
+        "8150",
         "TB"
       ],
       "team_name": "BillCroskeyCanDrownAFish"
@@ -141,7 +141,7 @@
         "SF"
       ],
       "record": {
-        "losses": 10,
+        "losses": 11,
         "ties": 0,
         "wins": 3
       },
@@ -153,7 +153,7 @@
         "2216",
         "7526",
         "1466",
-        "11729",
+        "8137",
         "13285",
         "SF"
       ],
@@ -182,13 +182,13 @@
       "record": {
         "losses": 7,
         "ties": 0,
-        "wins": 6
+        "wins": 7
       },
       "roster_id": 5,
       "starters": [
         "9228",
         "12481",
-        "12489",
+        "7588",
         "13298",
         "9997",
         "5844",
@@ -221,7 +221,7 @@
       "record": {
         "losses": 1,
         "ties": 0,
-        "wins": 12
+        "wins": 13
       },
       "roster_id": 6,
       "starters": [
@@ -261,7 +261,7 @@
       "record": {
         "losses": 8,
         "ties": 0,
-        "wins": 5
+        "wins": 6
       },
       "roster_id": 7,
       "starters": [
@@ -300,7 +300,7 @@
       "record": {
         "losses": 6,
         "ties": 0,
-        "wins": 7
+        "wins": 8
       },
       "roster_id": 8,
       "starters": [
@@ -338,7 +338,7 @@
         "SEA"
       ],
       "record": {
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
         "wins": 8
       },
@@ -380,7 +380,7 @@
       "record": {
         "losses": 5,
         "ties": 0,
-        "wins": 8
+        "wins": 9
       },
       "roster_id": 10,
       "starters": [
