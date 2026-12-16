@@ -17,7 +17,7 @@
     "nfl_week": 15,
     "season_type": "regular"
   },
-  "generated_at": "2026-12-16T08:40:06Z",
+  "generated_at": "2026-12-16T21:10:59Z",
   "network": {
     "abbr": "WMLN",
     "name": "Wet Meat League Network"
@@ -241,7 +241,7 @@
     "12457": {
       "n": "Jaydon Blue",
       "pos": "RB",
-      "t": ""
+      "t": "NO"
     },
     "12469": {
       "n": "Dylan Sampson",
@@ -941,7 +941,7 @@
     "8116": {
       "n": "Pierre Strong Jr.",
       "pos": "RB",
-      "t": "GB"
+      "t": ""
     },
     "8121": {
       "n": "Romeo Doubs",
