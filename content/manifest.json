@@ -1,7 +1,7 @@
 {
-  "champion": "TBD",
-  "data_season": "2026",
-  "data_status": "in_season",
+  "champion": "Brave Mujahideen Fighters",
+  "data_season": "2025",
+  "data_status": "complete",
   "draft": {
     "draft_id": "1357559174719885312",
     "picks_made": 150,
@@ -17,15 +17,15 @@
     "standings": "content/standings.json",
     "transactions": "content/transactions.json"
   },
-  "generated_at": "2026-12-15T14:03:58Z",
+  "generated_at": "2026-12-16T08:40:06Z",
   "league_name": "Wet Meat League 2.0",
-  "mode": "in_season",
+  "mode": "offseason",
   "power": {
     "method": "computed",
     "week": 14
   },
   "transactions": {
-    "count": 280,
-    "trades": 7
+    "count": 301,
+    "trades": 8
   }
 }
