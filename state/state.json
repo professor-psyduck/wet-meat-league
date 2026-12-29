@@ -1,8 +1,8 @@
 {
   "cursors": {
-    "content_hash": "249c1ddb5d348ba61421efa2221883d22e5aca7d7d623a484cf75d913b972e01"
+    "content_hash": "713d008ac2cc134edbe73e97674504929bc6010646d1b1e23f81806a28755d2b"
   },
-  "last_run": "2026-12-28T22:37:29Z",
+  "last_run": "2026-12-29T07:19:20Z",
   "resolved": {
     "chain": [
       "1357559174707281920",
@@ -18,7 +18,7 @@
     "league_name": "Wet Meat League 2.0",
     "mode": "offseason",
     "nfl_season": "2026",
-    "nfl_week": 16,
+    "nfl_week": 17,
     "season_type": "regular"
   },
   "schema": 1,
